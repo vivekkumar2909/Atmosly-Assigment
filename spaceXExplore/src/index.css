@@ -1,0 +1,213 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  /* padding: 1rem;
+   */
+  margin-top: 1rem;
+}
+
+.subheading {
+  text-align: center;
+  /* padding: 1rem; */
+  margin-bottom: 1rem;
+  color: rgb(122, 122, 240);
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.searchBar_filters {
+  display: flex;
+  gap: 1rem;
+  color: #9ec7f7;
+  padding: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.filters input,
+.filters select {
+  padding: 0.4rem 0.6rem;
+}
+
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  background: #eee;
+  border-radius: 8px;
+  padding: 0.2rem 0.5rem;
+  margin-right: 0.3rem;
+  font-size: 0.8rem;
+}
+
+.badge_year {
+  background: #eee;
+  border-radius: 8px;
+  color: #4898f5;
+  padding: 0.2rem 0.5rem;
+  margin-right: 0.3rem;
+  font-size: 0.8rem;
+}
+
+.date {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.details {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.6rem;
+  border: none;
+  background: #0070f3;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  padding: 1rem;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.modal-content img {
+  max-width: 150px;
+  margin-bottom: 1rem;
+}
+
+.modal-content button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.skeleton {
+  height: 150px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #eee, #ddd, #eee);
+  animation: loading 1.2s infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: -200px 0;
+  }
+
+  100% {
+    background-position: 200px 0;
+  }
+}
+
+/* .badge_year {
+  color: "blue";
+} */
+
+.searchBar {
+  border-radius: 10px;
+  width: 400px;
+}
+
+.searchBar_filters {
+  border-radius: 10px;
+  width: 200px;
+}
+
+.no_option {
+  justify-content: center;
+  align-items: center;
+  flex: auto;
+  margin: auto;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  /* centers horizontally */
+  align-items: center;
+  /* centers vertically */
+  gap: 1rem;
+  /* space between buttons and text */
+  margin: 2rem 0;
+  /* some spacing above/below */
+}
+
+.pagination button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #9fc9f3;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #125a9c;
+}
+
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-weight: 500;
+}
